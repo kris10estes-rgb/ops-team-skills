@@ -1,0 +1,36 @@
+[
+  {
+    "quote_id": "Q-1001",
+    "verdict": "approve",
+    "note": "Hours meet the rate card. Approved as quoted."
+  },
+  {
+    "quote_id": "Q-1002",
+    "verdict": "send_back",
+    "note": "Hours are under the rate card floor. menu_build: quoted 10 h, rate card floor is 12 h for 24 devices.",
+    "gaps": [
+      "menu_build: quoted 10 h, rate card floor is 12 h for 24 devices."
+    ]
+  },
+  {
+    "quote_id": "Q-1003",
+    "verdict": "decide",
+    "note": "No project management line on a quote this size."
+  },
+  {
+    "quote_id": "Q-1004",
+    "verdict": "decide",
+    "note": "Unknown work type 'drive_thru_animation': no rate on the card."
+  },
+  {
+    "quote_id": "Q-1005",
+    "verdict": "route",
+    "note": "Belongs to the retail vertical; hand to its approver.",
+    "route_to": "Retail vertical lead"
+  },
+  {
+    "quote_id": "Q-1006",
+    "verdict": "approve",
+    "note": "Hours meet the rate card. Approved as quoted."
+  }
+]

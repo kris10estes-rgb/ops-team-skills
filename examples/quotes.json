@@ -1,0 +1,24 @@
+[
+  {"id": "Q-1001", "vertical": "food", "lines": [
+    {"work_type": "menu_build", "devices": 12, "hours": 6},
+    {"work_type": "qa_pass", "devices": 12, "hours": 1.5}
+  ]},
+  {"id": "Q-1002", "vertical": "food", "lines": [
+    {"work_type": "menu_build", "devices": 24, "hours": 10},
+    {"work_type": "qa_pass", "devices": 24, "hours": 2.4},
+    {"work_type": "project_management", "hours": 2}
+  ]},
+  {"id": "Q-1003", "vertical": "food", "lines": [
+    {"work_type": "site_setup", "devices": 16, "hours": 14},
+    {"work_type": "qa_pass", "devices": 16, "hours": 2}
+  ]},
+  {"id": "Q-1004", "vertical": "food", "lines": [
+    {"work_type": "drive_thru_animation", "devices": 4, "hours": 6}
+  ]},
+  {"id": "Q-1005", "vertical": "retail", "lines": [
+    {"work_type": "promo_build", "devices": 40, "hours": 10}
+  ]},
+  {"id": "Q-1006", "vertical": "food", "lines": [
+    {"work_type": "promo_build", "devices": 2, "hours": 3}
+  ]}
+]

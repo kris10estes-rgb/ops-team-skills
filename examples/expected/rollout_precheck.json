@@ -1,0 +1,63 @@
+{
+  "checked": 11,
+  "clear": [
+    "001",
+    "002",
+    "003",
+    "020"
+  ],
+  "skipped_test_rows": [
+    "900"
+  ],
+  "blocking": 6,
+  "by_owner": {
+    "project team": [
+      {
+        "store_id": "005",
+        "owner": "project team",
+        "blocking": true,
+        "finding": "Not approved to install."
+      }
+    ],
+    "content ops": [
+      {
+        "store_id": "008",
+        "owner": "content ops",
+        "blocking": true,
+        "finding": "3 devices for a drive_thru_4 layout that needs 4."
+      },
+      {
+        "store_id": "016",
+        "owner": "content ops",
+        "blocking": false,
+        "finding": "Menu variant 'late_night' has no site group."
+      },
+      {
+        "store_id": "018",
+        "owner": "content ops",
+        "blocking": true,
+        "finding": "4 devices for a drive_thru_6 layout that needs 6."
+      },
+      {
+        "store_id": "031",
+        "owner": "content ops",
+        "blocking": true,
+        "finding": "Not on the store master list. Stop and confirm the store number."
+      }
+    ],
+    "client lead": [
+      {
+        "store_id": "009",
+        "owner": "client lead",
+        "blocking": true,
+        "finding": "POS not ready, so the store holds."
+      },
+      {
+        "store_id": "012",
+        "owner": "client lead",
+        "blocking": true,
+        "finding": "POS not confirmed on the master list."
+      }
+    ]
+  }
+}

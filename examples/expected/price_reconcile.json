@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "total": 10,
+    "ambiguous": 2,
+    "inactive": 1,
+    "mismatch": 1,
+    "missing": 1,
+    "ok": 5,
+    "ready_to_build": false
+  },
+  "results": [
+    {
+      "slot": "Board 1 / Slot 1",
+      "item": "Harbor Classic",
+      "code": "B100",
+      "status": "ok"
+    },
+    {
+      "slot": "Board 1 / Slot 2",
+      "item": "Double Harbor",
+      "code": "B101",
+      "status": "mismatch",
+      "detail": "comp 10.49, export 10.99"
+    },
+    {
+      "slot": "Board 1 / Slot 3",
+      "item": "Smokehouse Stack",
+      "code": "B102",
+      "status": "ok"
+    },
+    {
+      "slot": "Board 1 / Slot 4",
+      "item": "Veggie Dock Burger",
+      "status": "inactive",
+      "code": "B103",
+      "detail": "switched off in the export"
+    },
+    {
+      "slot": "Board 2 / Slot 1",
+      "item": "Sea Salt Fries",
+      "code": "F201",
+      "status": "ok"
+    },
+    {
+      "slot": "Board 2 / Slot 2",
+      "item": "Lemonade",
+      "status": "ambiguous",
+      "detail": "ambiguous: D300, D301"
+    },
+    {
+      "slot": "Board 2 / Slot 3",
+      "item": "Shake",
+      "status": "ambiguous",
+      "detail": "ambiguous: D310, D311"
+    },
+    {
+      "slot": "Board 2 / Slot 4",
+      "item": "Extra Pickles",
+      "code": "T400",
+      "status": "ok"
+    },
+    {
+      "slot": "Board 3 / Slot 1",
+      "item": "Kids & Co Meal",
+      "code": "C500",
+      "status": "ok"
+    },
+    {
+      "slot": "Board 3 / Slot 2",
+      "item": "Harbor Melt",
+      "status": "missing",
+      "detail": "name not in export"
+    }
+  ]
+}

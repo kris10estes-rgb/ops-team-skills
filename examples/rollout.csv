@@ -1,0 +1,13 @@
+store_id,store_name,layout,device_count
+001,Harbor Street Burgers #001,drive_thru_4,4
+002,Harbor Street Burgers #002,dining_3,3
+003,Harbor Street Burgers #003,drive_thru_4,4
+005,Harbor Street Burgers #005,dining_3,3
+008,Harbor Street Burgers #008,drive_thru_4,3
+009,Harbor Street Burgers #009,dining_3,3
+012,Harbor Street Burgers #012,drive_thru_4,4
+016,Harbor Street Burgers #016,dining_3,3
+018,Harbor Street Burgers #018,drive_thru_6,4
+020,Harbor Street Burgers #020,dining_3,3
+031,Harbor Street Burgers #031,dining_3,3
+900,HSB Test Lab,dining_3,3

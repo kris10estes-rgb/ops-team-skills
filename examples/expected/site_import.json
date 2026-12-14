@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "site_code": "025",
+      "site_name": "Harbor Street Burgers #025",
+      "address": "410 Oak St",
+      "city": "Louisville",
+      "state": "KY",
+      "postal_code": "40202",
+      "country": "US",
+      "time_zone": "America/Kentucky/Louisville"
+    },
+    {
+      "site_code": "026",
+      "site_name": "Harbor Street Burgers #026",
+      "address": "12 Elm St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "postal_code": "45202",
+      "country": "US",
+      "time_zone": "America/New_York"
+    },
+    {
+      "site_code": "027",
+      "site_name": "Harbor Street Burgers #027",
+      "address": "88 Queen St",
+      "city": "Toronto",
+      "state": "ON",
+      "postal_code": "M5H 2N2",
+      "country": "CA",
+      "time_zone": "America/Toronto"
+    }
+  ],
+  "skipped_live": [
+    "001"
+  ],
+  "problems": [
+    {
+      "store_id": "028",
+      "problem": "no time zone for state 'NS'"
+    },
+    {
+      "store_id": "026",
+      "problem": "listed twice"
+    }
+  ],
+  "ready": false
+}

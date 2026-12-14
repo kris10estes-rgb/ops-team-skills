@@ -1,0 +1,7 @@
+{
+  "name": "ops-team-skills",
+  "version": "1.2.0",
+  "description": "Eight Claude Code skills for a content operations team: a daily admin run, estimate review, ticket sweep, rollout pre-check, price reconcile, site import builder, ticket triage and a verified bulk update loop. Report first, people approve.",
+  "author": {"name": "Kristen Estes"},
+  "keywords": ["operations", "enablement", "claude-code", "skills", "human-in-the-loop"]
+}

@@ -1,0 +1,72 @@
+{
+  "watch_first": [
+    {
+      "ticket": 5109,
+      "owner": "Project team",
+      "flags": [
+        "reopened by a client reply"
+      ]
+    },
+    {
+      "ticket": 5110,
+      "owner": "Content ops",
+      "flags": [
+        "past due since 2026-02-28"
+      ]
+    },
+    {
+      "ticket": 5111,
+      "owner": "Client lead",
+      "flags": [
+        "waiting since 2026-02-26"
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "action": "merge",
+      "primary": 5101,
+      "duplicates": [
+        5102,
+        5103
+      ],
+      "reason": "store 014 OH, order 88210 line 3"
+    }
+  ],
+  "held_apart": [
+    {
+      "store": "014",
+      "order": "88210",
+      "tickets": [
+        5101,
+        5104
+      ],
+      "reason": "same store and order, but address, experience, state or line differ"
+    },
+    {
+      "store": "022",
+      "order": "88305",
+      "tickets": [
+        5105,
+        5106
+      ],
+      "reason": "same store and order, but address, experience, state or line differ"
+    }
+  ],
+  "cleanup": [
+    {
+      "action": "cleanup",
+      "ticket": 5105,
+      "fixes": [
+        {
+          "field": "subject",
+          "to": "022 | Dining room | Order 88305"
+        },
+        {
+          "field": "tags",
+          "add": "integration"
+        }
+      ]
+    }
+  ]
+}

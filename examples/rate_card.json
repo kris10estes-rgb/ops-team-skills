@@ -1,0 +1,13 @@
+{
+  "client": "Harbor Street Burgers",
+  "note": "Sample rate card. All figures are made up for this repo.",
+  "work_types": {
+    "menu_build": {"hours_per_device": 0.5, "min_hours": 2},
+    "promo_build": {"hours_per_device": 0.25, "min_hours": 1},
+    "site_setup": {"hours_per_device": 0.75, "min_hours": 1.5},
+    "qa_pass": {"hours_per_device": 0.1, "min_hours": 1}
+  },
+  "project_management": {"percent": 0.15, "min_hours": 1, "required_over_hours": 8},
+  "approvers": {"food": "Food vertical lead", "retail": "Retail vertical lead", "media": "Media vertical lead"},
+  "standard_note": "Hours meet the rate card. Approved as quoted."
+}

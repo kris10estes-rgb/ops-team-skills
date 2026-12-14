@@ -1,0 +1,25 @@
+store_id,store_name,address,city,state,postal_code,country,region,approved_to_install,pos_ready,menu_variant
+001,Harbor Street Burgers #001,107 Main St,Louisville,KY,40202,US,KY,yes,yes,standard
+002,Harbor Street Burgers #002,114 Lake Ave,Cincinnati,OH,45202,US,OH,yes,yes,standard
+003,Harbor Street Burgers #003,121 River Rd,Evansville,IN,47708,US,IN,yes,yes,standard
+004,Harbor Street Burgers #004,128 Queen St,Nashville,TN,37203,US,TN,yes,yes,breakfast
+005,Harbor Street Burgers #005,135 Water St,Toronto,ON,M5H 2N2,CA,ON,no,yes,standard
+006,Harbor Street Burgers #006,142 Oak St,Vancouver,BC,V6B 1A1,CA,BC,yes,yes,standard
+007,Harbor Street Burgers #007,149 Elm St,Louisville,KY,40202,US,KY,yes,yes,standard
+008,Harbor Street Burgers #008,156 Harbor St,Cincinnati,OH,45202,US,OH,yes,yes,breakfast
+009,Harbor Street Burgers #009,163 Main St,Evansville,IN,47708,US,IN,yes,no,standard
+010,Harbor Street Burgers #010,170 Lake Ave,Nashville,TN,37203,US,TN,yes,yes,standard
+011,Harbor Street Burgers #011,177 River Rd,Toronto,ON,M5H 2N2,CA,ON,yes,yes,standard
+012,Harbor Street Burgers #012,184 Queen St,Vancouver,BC,V6B 1A1,CA,BC,yes,,breakfast
+013,Harbor Street Burgers #013,191 Water St,Louisville,KY,40202,US,KY,yes,yes,standard
+014,Harbor Street Burgers #014,198 Oak St,Cincinnati,OH,45202,US,OH,yes,yes,standard
+015,Harbor Street Burgers #015,205 Elm St,Evansville,IN,47708,US,IN,yes,yes,standard
+016,Harbor Street Burgers #016,212 Harbor St,Nashville,TN,37203,US,TN,yes,yes,late_night
+017,Harbor Street Burgers #017,219 Main St,Toronto,ON,M5H 2N2,CA,ON,yes,yes,standard
+018,Harbor Street Burgers #018,226 Lake Ave,Vancouver,BC,V6B 1A1,CA,BC,yes,yes,standard
+019,Harbor Street Burgers #019,233 River Rd,Louisville,KY,40202,US,KY,yes,yes,standard
+020,Harbor Street Burgers #020,240 Queen St,Cincinnati,OH,45202,US,OH,yes,yes,breakfast
+021,Harbor Street Burgers #021,247 Water St,Evansville,IN,47708,US,IN,yes,yes,standard
+022,Harbor Street Burgers #022,254 Oak St,Nashville,TN,37203,US,TN,yes,yes,standard
+023,Harbor Street Burgers #023,261 Elm St,Toronto,ON,M5H 2N2,CA,ON,yes,yes,standard
+024,Harbor Street Burgers #024,268 Harbor St,Vancouver,BC,V6B 1A1,CA,BC,yes,yes,breakfast

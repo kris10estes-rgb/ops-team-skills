@@ -1,0 +1,82 @@
+# Continuous integration for ops-team-skills.
+#
+# Runs the skill lint and the regression suite on every push and pull request to main.
+# Any failing check fails the job. To make failures block merges, require both
+# "Lint and regression tests" checks (one per Python version) in main's branch protection rules.
+#
+# Local equivalent, from the repository root:
+#   python3 -m venv .venv
+#   .venv/bin/python -m pip install --requirement requirements-dev.txt
+#   .venv/bin/python -m ops_skills lint .
+#   .venv/bin/python -m pytest
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Least privilege: the job only reads repository contents.
+permissions:
+  contents: read
+
+# One active run per pull request: a new push cancels the outdated run.
+# Pushes to main are never cancelled, so every commit on main gets a result.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  REQUIREMENTS_FILE: requirements-dev.txt
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  tests:
+    name: Lint and regression tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        # Oldest supported version and the newest.
+        python-version: ["3.11", "3.14"]
+
+    steps:
+      # Third-party actions are pinned to full commit SHAs; the comment records the release tag.
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python ${{ matrix.python-version }} with pip cache
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: ${{ env.REQUIREMENTS_FILE }}
+
+      # Put the venv first on PATH, so `python` in later steps runs inside .venv.
+      - name: Create virtual environment
+        run: |
+          python -m venv .venv
+          echo "$GITHUB_WORKSPACE/.venv/bin" >> "$GITHUB_PATH"
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --requirement "$REQUIREMENTS_FILE"
+          python -m pip list
+
+      - name: Lint every SKILL.md
+        run: python -m ops_skills lint .
+
+      - name: Check answer keys are current
+        run: |
+          python -m ops_skills estimate examples/quotes.json examples/rate_card.json --vertical food | diff - examples/expected/estimate_review.json
+          python -m ops_skills sweep examples/tickets.json --today 2026-03-03 | diff - examples/expected/ticket_sweep.json
+          python -m ops_skills reconcile examples/menu_comp.csv examples/price_export.csv | diff - examples/expected/price_reconcile.json
+
+      - name: Run regression suite
+        run: python -m pytest

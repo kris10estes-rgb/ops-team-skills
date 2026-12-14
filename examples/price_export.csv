@@ -1,0 +1,13 @@
+code,display_name,size,price,active
+B100,Harbor Classic,,8.49,Y
+B101,Double Harbor,,10.99,Y
+B102,Smokehouse Stack,,11.49,Y
+B103,Veggie Dock Burger,,9.29,N
+F200,Sea Salt Fries,Small,2.99,Y
+F201,Sea Salt Fries,Large,4.49,Y
+D300,Lemonade,Small,2.19,Y
+D301,Lemonade,Large,2.89,Y
+D310,Shake,,4.99,Y
+D311,Shake,,5.49,Y
+T400,Extra Pickles,,0.00,Y
+C500,Kids &amp;amp; Co Meal,,5.99,Y
